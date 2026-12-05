@@ -1,0 +1,6 @@
+{
+  "name": "Koronosori (کرنوسری)",
+  "description": "محاسبه‌گر تخصصی فواصل و درجات هفت دستگاه اصلی موسیقی ایرانی (شور، سه‌گاه، چهارگاه، ماهور، همایون، نوا، راست‌پنجگاه) با کوک دقیق ربع‌پرده‌ای و تحلیل آکادمیک ردیف.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
